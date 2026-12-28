@@ -7,10 +7,10 @@
 | # | Topic | One-liner |
 |---|-------|-----------|
 | 01 | [Change Tracking](01.Change-Tracking.md) | Entity states, the change tracker, gotchas |
-| 02 | [Transactions](02.Transactions.md) | Implicit, explicit, savepoints, `TransactionScope` |
+| 02 | [Transactions](02.Transactions.md) | Implicit, explicit, retries, savepoints, `TransactionScope` |
 | 03 | [Concurrency Handling](03.Concurrency-Handling.md) | Optimistic concurrency, `rowversion`, conflict resolution |
 | 04 | [Cascade Delete](04.Cascade-Delete.md) | Delete behaviors + soft delete via named filters |
-| 05 | [Bulk Operations](05.Bulk-Operations.md) | `ExecuteUpdate`/`ExecuteDelete` — **EF 10 non-expression lambdas + JSON support** |
+| 05 | [Bulk Operations](05.Bulk-Operations.md) | `ExecuteUpdate`/`ExecuteDelete`, conditional setters and JSON (EF 10), chunked jobs |
 | 06 | [Interceptors & SaveChanges Hooks](06.Interceptors-and-SaveChanges-Hooks.md) | Cross-cutting concerns: auditing, soft delete, outbox |
 
 ## After this module you can
