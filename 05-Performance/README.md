@@ -3,8 +3,8 @@
 > What separates "works in dev" from "scales in production." The lessons here pay back ×100.
 
 EF Core is fast *when used right*. Most "EF is slow" complaints trace to a handful of patterns —
-tracking when read-only, N+1, late filtering, missing pooling, untuned bulk paths. Fix these and
-EF often matches hand-tuned Dapper code.
+tracking when read-only, N+1, late filtering, saving in a loop. Fix these and EF comes close to
+hand-written SQL for most work.
 
 ## Contents
 
@@ -12,15 +12,15 @@ EF often matches hand-tuned Dapper code.
 |---|-------|-----------|
 | 01 | [Performance Fundamentals](01.Performance-Fundamentals.md) | Tracking, projection, N+1, batching, async |
 | 02 | [DbContext Pooling](02.DbContext-Pooling.md) | `AddDbContextPool`; reuse cost; pitfalls |
-| 03 | [Compiled & Precompiled Queries](03.Compiled-and-Precompiled-Queries.md) | When the plan cache isn't enough |
-| 04 | [Bulk Operations Performance](04.Bulk-Operations-Performance.md) | When to leave tracked entities for `ExecuteUpdate`/`ExecuteDelete` |
-| 05 | [Diagnosing Slow Queries](05.Diagnosing-Slow-Queries.md) | Query tags, `LogTo`, sensitive-data logging, profilers |
+| 03 | [Compiled & Precompiled Queries](03.Compiled-and-Precompiled-Queries.md) | EF's query cache, compiled queries, compiled models |
+| 04 | [Bulk Operations Performance](04.Bulk-Operations-Performance.md) | Measured: `SaveChanges`, `ExecuteUpdate`, chunks, bulk copy |
+| 05 | [Diagnosing Slow Queries](05.Diagnosing-Slow-Queries.md) | Query tags, command logs, slow-query interceptor, execution plans |
 
 ## After this module you can
 
 - Spot the most common EF perf anti-patterns at a glance.
 - Set up DbContext pooling without breaking lifetime assumptions.
-- Decide when to compile a query and when EF's plan cache is enough.
+- Decide when to compile a query and when EF's query cache is enough.
 - Diagnose a slow query end-to-end and prove the fix.
 
 ---
