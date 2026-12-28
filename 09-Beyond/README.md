@@ -6,7 +6,7 @@
 
 | # | Topic | One-liner |
 |---|-------|-----------|
-| 01 | [EF Anti-Patterns](01.EF-Anti-Patterns.md) | Captive DbContext, generic Repository, N+1, async-over-sync, `EnableSensitiveDataLogging` in prod |
+| 01 | [EF Anti-Patterns](01.EF-Anti-Patterns.md) | Captive DbContext, generic Repository, N+1, sync-over-async, `Update` with client data |
 | 02 | [EF vs Dapper vs Raw](02.EF-vs-Dapper-vs-Raw.md) | Tool selection: ORM vs micro-ORM vs raw, with concrete scenarios |
 | 03 | [Study Plan](03.Study-Plan.md) | Ordered roadmap + spaced-repetition checklist |
 

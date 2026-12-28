@@ -25,8 +25,8 @@ double as visual anchors when skimming.
 7. **`## ⚖️ Trade-offs / Performance`** — honest. Numbers > adjectives where possible.
 8. **`## ✅ When to Use / 🚫 When to Avoid`** — including how the feature is *misused* (its
    anti-pattern failure mode).
-9. **`## 🆕 Latest EF Notes (8 / 9 / 10)`** — version-specific differences. Use callouts like
-   *"New in EF 10"*, *"Requires EF 8+"*, *"Behavior changed in EF 9"*.
+9. **`## 🆕 Latest EF Notes (8 / 9 / 10 / 11)`** — version-specific differences. Use callouts like
+   *"New in EF 11"*, *"Behavior changed in EF 9"*. No filler: a version without a change needs no line.
 10. **`## 🌍 Real-World & Production Tips`** — gotchas, what to log, what to monitor.
 11. **`## 🎯 Practice (with full solutions)`** — 2–3 refactoring/scenario exercises (easy → hard),
     each with a complete C# solution and *why it's better*. The solutions live **inside this repo**
@@ -42,8 +42,10 @@ double as visual anchors when skimming.
 ## Conventions
 
 - **Audience:** a C# developer who can build a basic app but is new (or rusty) on EF Core.
-- **Target version:** **EF Core 10** is the default. Always show the EF 10 idiom; call out EF 8/9
-  alternatives or behavior changes explicitly.
+- **Target version:** **EF Core 10** is the default. Always show the EF 10 idiom; mark EF 11 features;
+  mention EF 8/9 only where it helps someone who upgrades.
+- **Check before you write.** Run the code and copy the SQL from the output. Put versions, dates and licences
+  into [FACTS.md](FACTS.md) with their source.
 - **Database provider:** **SQL Server primary** (`Microsoft.EntityFrameworkCore.SqlServer`). Add
   PostgreSQL (Npgsql) / SQLite / Cosmos callouts where the behavior diverges.
 - **Async by default** — examples use `async`/`await` and `*Async` overloads.
@@ -85,9 +87,8 @@ double as visual anchors when skimming.
 ## ✅ When to Use / 🚫 When to Avoid
 
 ## 🆕 Latest EF Notes (8 / 9 / 10)
-- **EF 8:** ...
-- **EF 9:** ...
 - **EF 10:** ...
+- **EF 11:** ...
 
 ## 🌍 Real-World & Production Tips
 
