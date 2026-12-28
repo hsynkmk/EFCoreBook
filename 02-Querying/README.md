@@ -10,11 +10,11 @@ This module walks you through every form of query EF supports, with the SQL each
 | # | Topic | One-liner |
 |---|-------|-----------|
 | 01 | [Basic Queries](01.Basic-Queries.md) | LINQ to entities, projections, filtering, ordering, async |
-| 02 | [Advanced Querying](02.Advanced-Querying.md) | Grouping, set ops, **EF 10 LeftJoin/RightJoin**, `EF.Functions` |
+| 02 | [Advanced Querying](02.Advanced-Querying.md) | Grouping, top-N per group, set ops, **`LeftJoin`/`RightJoin` (EF 10)**, `EF.Functions` |
 | 03 | [Loading Strategies](03.Loading-Strategies.md) | Eager (`Include`) / explicit / lazy + lazy-loading proxies |
 | 04 | [Split Queries](04.Split-Queries.md) | Avoid cartesian explosion with `AsSplitQuery` |
-| 05 | [Raw SQL Queries](05.Raw-SQL-Queries.md) | `FromSql`, `ExecuteSql`, **EF 8+ `SqlQuery<T>`** for primitives |
-| 06 | [Compiled & Precompiled Queries](06.Compiled-and-Precompiled-Queries.md) | Reuse plans; **EF 9 MSBuild compiled model**; AOT |
+| 05 | [Raw SQL Queries](05.Raw-SQL-Queries.md) | `FromSql`, `ExecuteSql`, `SqlQuery<T>` for primitives and DTOs |
+| 06 | [Compiled & Precompiled Queries](06.Compiled-and-Precompiled-Queries.md) | Query cache, compiled queries, compiled models and their limits; AOT |
 | 07 | [Query Tags & Diagnostics](07.Query-Tags-and-Diagnostics.md) | `TagWith` + capturing SQL in logs |
 | 08 | [No-Tracking & Identity Resolution](08.No-Tracking-and-Identity-Resolution.md) | When to drop tracking; `AsNoTrackingWithIdentityResolution` |
 
