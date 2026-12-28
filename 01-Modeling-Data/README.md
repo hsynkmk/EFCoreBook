@@ -3,9 +3,9 @@
 > The biggest, most important module. Most senior EF depth lives here.
 
 Modeling decisions outlive any single query. A solid model makes queries simple and migrations
-painless; a sloppy one bleeds into every layer forever. This module includes everything new and
-exciting in EF Core 8/9/10 — **complex types**, **JSON columns**, **primitive collections**,
-**HierarchyId**, **vector data**, and **named query filters**.
+painless; a sloppy one bleeds into every layer forever. This module also covers the modern mappings:
+**complex types**, **JSON columns**, **primitive collections**, **HierarchyId**, **vector data**, and
+**named query filters**.
 
 ## Contents
 
@@ -20,9 +20,9 @@ exciting in EF Core 8/9/10 — **complex types**, **JSON columns**, **primitive 
 | 07 | [Indexes & Constraints](07.Indexes-and-Constraints.md) | Unique, composite, filtered, covering |
 | 08 | [Global & Named Query Filters](08.Global-and-Named-Query-Filters.md) | Soft delete + multi-tenancy; **EF 10 named filters** |
 | 09 | [Temporal Tables](09.Temporal-Tables.md) | Built-in history (SQL Server) |
-| 10 | [JSON Columns & Primitive Collections](10.JSON-Columns-and-Primitive-Collections.md) | **EF 8** intro → **EF 9** read-only → **EF 10** SQL 2025 `json` type |
+| 10 | [JSON Columns & Primitive Collections](10.JSON-Columns-and-Primitive-Collections.md) | **EF 7** JSON columns → **EF 8** primitive collections → **EF 10** SQL 2025 `json` type → **EF 11** JSON indexes |
 | 11 | [HierarchyId & Tree Data](11.HierarchyId-and-Tree-Data.md) | SQL Server hierarchies (EF 8+) |
-| 12 | [Vector Data for AI](12.Vector-Data-for-AI.md) | **EF 10** vector type + `VECTOR_DISTANCE()` + Cosmos vector search |
+| 12 | [Vector Data for AI](12.Vector-Data-for-AI.md) | **EF 10** vector type + exact search → **EF 11** vector index + approximate search |
 
 ## After this module you can
 
