@@ -10,7 +10,7 @@ If you skip this you'll learn EF backwards: memorizing APIs without knowing what
 | # | Topic | One-liner |
 |---|-------|-----------|
 | 01 | [What Is EF Core](01.What-Is-EF-Core.md) | The big picture: ORMs, EF vs Dapper vs raw SQL, when (not) to use EF |
-| 02 | [Setting Up EF Core](02.Setting-Up-EF-Core.md) | Install (EF 10 / .NET 10), packages, project structure |
+| 02 | [Setting Up EF Core](02.Setting-Up-EF-Core.md) | Install (EF 10 / .NET 10), packages, the `dotnet ef` tool |
 | 03 | [Your First CRUD](03.Your-First-CRUD.md) | End-to-end walkthrough: entity → migration → save/query |
 | 04 | [Database Providers](04.Database-Providers.md) | SQL Server, PostgreSQL, SQLite, InMemory, Cosmos — trade-offs |
 
