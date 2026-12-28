@@ -8,9 +8,9 @@
 |---|-------|-----------|
 | 01 | [Dependency Injection](01.Dependency-Injection.md) | `AddDbContext` lifetimes, scoping, factory patterns |
 | 02 | [Configuration & Connection Strings](02.Configuration-and-Connection-Strings.md) | User secrets, Key Vault, env-specific |
-| 03 | [Logging & Diagnostics](03.Logging-and-Diagnostics.md) | `LogTo`, `EnableSensitiveDataLogging`, query tags, EventCounters |
+| 03 | [Logging & Diagnostics](03.Logging-and-Diagnostics.md) | Log levels, query tags, OpenTelemetry, metrics, health checks |
 | 04 | [Error Handling & Resilience](04.Error-Handling-and-Resilience.md) | `EnableRetryOnFailure`, transient errors, deadlock retries |
-| 05 | [Security Best Practices](05.Security-Best-Practices.md) | Parameterization, least-priv, encryption, audit, secrets |
+| 05 | [Security Best Practices](05.Security-Best-Practices.md) | Injection, least privilege, encryption, DTOs, ownership, tenants |
 
 ## After this module you can
 
