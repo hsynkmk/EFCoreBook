@@ -69,7 +69,7 @@ production tips → **refactoring practice with solutions** → takeaways. See [
 ## 🔄 Keeping it current
 
 Version numbers, support dates and licences are listed in [FACTS.md](FACTS.md) with their source and the date
-of the next check. The code in [`samples/`](samples/README.md) runs in CI against SQLite and SQL Server 2025.
+of the next check. The code in [`samples/`](samples/README.md) is tested against SQLite and SQL Server 2025.
 Folder [`Archive/`](Archive/) holds the notes this course grew out of; they are no longer updated.
 
 ---

@@ -1,0 +1,41 @@
+name: CI
+
+on:
+  push:
+    branches: [main]
+  pull_request:
+
+permissions:
+  contents: read
+
+jobs:
+  check:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v7
+      - uses: actions/setup-dotnet@v6
+        with:
+          dotnet-version: 10.0.x
+      - name: Links
+        run: python3 -I scripts/check_links.py
+      - name: Facts are well formed
+        run: python3 -I scripts/check_facts.py
+      # Runs only if you accept Microsoft's licence terms for the SQL Server container:
+      # set the repository variable MSSQL_ACCEPT_EULA to Y. Without it those tests are skipped.
+      - name: Start SQL Server 2025
+        if: vars.MSSQL_ACCEPT_EULA == 'Y'
+        env:
+          ACCEPT_EULA: ${{ vars.MSSQL_ACCEPT_EULA }}
+          MSSQL_PID: Developer
+        run: |
+          export MSSQL_SA_PASSWORD="Ci1!$(openssl rand -hex 12)"
+          docker run -d --name sql -p 1433:1433 -e ACCEPT_EULA -e MSSQL_PID -e MSSQL_SA_PASSWORD \
+            mcr.microsoft.com/mssql/server:2025-latest
+          for i in $(seq 60); do
+            docker logs sql 2>&1 | grep -q "SQL Server is now ready for client connections" && break
+            sleep 2
+          done
+          echo "EFBOOK_SQLSERVER=Server=localhost;User ID=sa;Password=$MSSQL_SA_PASSWORD;TrustServerCertificate=True" >> "$GITHUB_ENV"
+      - name: Samples
+        working-directory: samples
+        run: dotnet test

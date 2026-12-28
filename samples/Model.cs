@@ -8,7 +8,7 @@ public interface ISoftDeletable { bool IsDeleted { get; set; } }
 
 public class Blog : ISoftDeletable {
     public int Id { get; set; }
-    public int TenantId { get; set; }
+    public int TenantId { get; set; } = 1;
     public string Title { get; set; } = "";
     public string? Url { get; set; }
     public int Views { get; set; }
