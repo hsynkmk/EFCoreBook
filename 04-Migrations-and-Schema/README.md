@@ -18,7 +18,7 @@ versioning strategies for breaking changes.
 ## After this module you can
 
 - Add, apply, and revert migrations safely.
-- Generate idempotent SQL bundles for CI/CD.
+- Generate idempotent SQL scripts and migration bundles for CI/CD.
 - Roll out breaking schema changes with expand-contract migrations.
 - Configure design-time so EF tooling works for any environment.
 
